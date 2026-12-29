@@ -1,0 +1,6 @@
+{
+  "name": "WISDOM BOT",
+  "description": "Production-ready WhatsApp Business Cloud API automation platform and admin dashboard with Meta webhook verification, signature validation, customizable replies, and live conversation tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
